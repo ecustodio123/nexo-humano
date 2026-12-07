@@ -34,14 +34,12 @@ export const photos = {
     width: 1440,
     height: 960,
     alt: 'Profesionales conversan alrededor de una mesa en una oficina luminosa',
-    source: 'https://www.pexels.com/photo/photo-of-people-near-cork-board-3184652/',
   },
   about: {
     name: 'acompanamiento',
     width: 1120,
     height: 747,
     alt: 'Una facilitadora guía una conversación con un equipo en una sala de reuniones',
-    source: 'https://www.pexels.com/photo/photo-of-woman-standing-in-front-of-people-3184322/',
   },
 }
 

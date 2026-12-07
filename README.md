@@ -20,5 +20,3 @@ Para previsualizar el resultado localmente, ejecuta `npm run build` seguido de `
 ## Contenido
 
 El archivo `src/content.js` centraliza los textos principales, la propuesta de servicios, la metodología y el número de WhatsApp. Los servicios y los pasos requieren validación de Nexo Humano antes de usar la página como sitio comercial definitivo.
-
-Las fotografías ilustrativas de [fauxels](https://www.pexels.com/@fauxels/) se distribuyen en WebP bajo la [licencia de Pexels](https://www.pexels.com/license/). El logo proviene del material entregado para el proyecto.

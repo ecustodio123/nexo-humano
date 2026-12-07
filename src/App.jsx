@@ -319,9 +319,6 @@ function Footer({ buildYear }) {
         </div>
         <div className="footer-meta">
           <p>© <CopyrightYear buildYear={buildYear} /> {brand.name}.</p>
-          <p>
-            Fotografías ilustrativas de <a href={photos.hero.source}>fauxels</a> en <a href={photos.about.source}>Pexels</a>.
-          </p>
           <p>Demostración web desarrollada por <a href="https://kafkatech.online/">Kafka Tech</a>.</p>
         </div>
       </div>
