@@ -1,0 +1,36 @@
+[
+ {
+  "shape": "corporate narrative",
+  "theme": "brand",
+  "axes": "light/geometric-sans/cool",
+  "hero": "stage",
+  "nav": "edge-aligned",
+  "footer": "brand and links",
+  "imagery": "licensed workplace photography",
+  "photos": [
+   "pexels:3184652",
+   "pexels:3184322"
+  ],
+  "entry": "Nexo Humano",
+  "fingerprint": "split hero, value rail, mirrored photo, service cards, dark goals, timeline, audience rail, green invitation, contact",
+  "sections": [
+   "hero",
+   "value strip",
+   "about",
+   "services",
+   "wellbeing",
+   "approach",
+   "audience",
+   "invitation",
+   "contact",
+   "footer"
+  ],
+  "signature": "photographic arch with a teal headline turn",
+  "waived": [
+   "38iii"
+  ],
+  "prompt": "Corporate demo for Nexo Humano based on the provided brief and logo.",
+  "date": "2026-12-07",
+  "mode": "build"
+ }
+]
